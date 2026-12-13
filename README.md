@@ -1,36 +1,30 @@
-# 📉 Numerical Optimization Methods
+# Numerical Optimization Methods
 
-Python implementations of core **unconstrained optimization algorithms**, compared on convex and non-convex test functions, including the ill-conditioned **Rosenbrock** function, with convergence plots and trajectory visualisations.
+Python implementations of standard unconstrained optimization methods. They are compared on convex and non-convex test functions, including the ill-conditioned Rosenbrock function.
 
-> Coursework labs · Optimization, IIT Bombay
+Lab coursework, Optimization, IIT Bombay.
 
----
+## Notebooks
 
-## 🧮 Algorithms implemented
-
-| Method | Notebook |
+| Notebook | Topic |
 |---|---|
-| Brute-force grid search (1-D and 2-D) and accuracy vs. ε trade-off | `lab_1_Q2.ipynb` |
-| Gradient descent on the Rosenbrock function | `lab_1_Q3.ipynb` |
-| **Newton's method** with an analytic Hessian, stopping tolerance swept from 10⁻¹ to 10⁻¹² | `lab_1_Q4.ipynb` |
-| Gradient descent: **fixed step vs. exact line search** | `lab_2_Q1.ipynb` |
-| Gradient descent with **backtracking (Armijo) line search** | `lab2_2.ipynb` |
-| Exact-line-search gradient descent vs. **Newton's method**: iterations and runtime | `lab_2_4.ipynb` |
+| `lab_1_Q2.ipynb` | Brute-force grid search in one and two dimensions; accuracy against grid resolution |
+| `lab_1_Q3.ipynb` | Gradient descent on the Rosenbrock function |
+| `lab_1_Q4.ipynb` | Newton's method with an analytic Hessian; stopping tolerance from $10^{-1}$ to $10^{-12}$ |
+| `lab_2_Q1.ipynb` | Gradient descent with a fixed step size and with exact line search |
+| `lab2_2.ipynb` | Gradient descent with backtracking (Armijo) line search |
+| `lab_2_4.ipynb` | Exact-line-search gradient descent against Newton's method: iterations and run time |
 
-## 📊 What's analysed
+## What is compared
 
-- Iterations to convergence vs. tolerance
-- Optimisation trajectories over contour plots
-- Effect of conditioning (Rosenbrock parameter *b*) on gradient descent vs. Newton
-- Step-size selection: fixed, exact and backtracking
+- Number of iterations to converge as the tolerance is tightened.
+- Iterate trajectories on contour plots of each function.
+- The effect of conditioning (the Rosenbrock parameter $b$) on gradient descent and on Newton's method.
+- Step-size rules: fixed, exact line search and backtracking.
 
-## ▶️ Running
+## Running
 
 ```bash
 pip install numpy matplotlib jupyter
 jupyter notebook
 ```
-
-## 🧰 Tech
-
-`Python` · `NumPy` · `Matplotlib`
